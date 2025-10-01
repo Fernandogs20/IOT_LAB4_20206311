@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TELE-WEATHER</string>
+    <string name="app_logo">App Logo</string>
+    <string name="welcome_message">Bienvenido a TELE-WEATHER</string>
+    <string name="subtitle">Seguimiento y Predicción del Clima Mundial</string>
+    <string name="enter_button">Ingresar</string>
+    <string name="author">Elaborado por: Tu Nombre/Código</string>
+
+    <!-- Navigation -->
+    <string name="nav_locations">Locations</string>
+    <string name="nav_forecast">Pronóstico</string>
+    <string name="nav_sports">Futuro</string>
+
+    <!-- Errors -->
+    <string name="no_internet">Sin conexión a Internet</string>
+    <string name="no_internet_message">Para usar esta aplicación necesitas estar conectado a Internet.</string>
+    <string name="settings">Configuración</string>
+    <string name="cancel">Cancelar</string>
+</resources>
